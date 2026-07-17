@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink;
+  }
+}
+
+@layer components {
+  /* Signature element: a license-plate style tag, used for status/category/price chips
+     throughout the site -- a nod to Rwandan plate design (bold border, letter-spaced
+     monospace code, high contrast chip). */
+  .plate-tag {
+    @apply inline-flex items-center gap-1.5 font-mono text-xs font-bold tracking-widest uppercase
+           px-3 py-1.5 rounded-lg border-2 border-ink bg-plate-yellow text-plate-black;
+  }
+  .plate-tag--dark {
+    @apply bg-ink text-cream border-cream/20;
+  }
+  .plate-tag--outline {
+    @apply bg-transparent text-ink border-ink;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ember hover:bg-ember-600
+           text-cream font-display font-bold uppercase tracking-wide text-sm
+           px-6 py-3.5 rounded-xl transition-colors duration-150;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 bg-transparent hover:bg-ink hover:text-cream
+           border-2 border-ink text-ink font-display font-bold uppercase tracking-wide text-sm
+           px-6 py-3.5 rounded-xl transition-colors duration-150;
+  }
+  .container-page {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-10;
+  }
+}
