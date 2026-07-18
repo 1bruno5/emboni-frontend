@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import logoFull from '../assets/logo-full.jpeg'
+import heroBanner from '../assets/hero-banner.jpeg'
 
 const isOpen = ref(false)
 const links = [
@@ -17,9 +17,9 @@ const links = [
     <div class="container-page flex items-center justify-between h-16 md:h-20">
       <RouterLink to="/" class="flex items-center gap-3 group" @click="isOpen = false">
         <img
-          :src="heroPoster"
+          :src="heroBanner"
           alt="Imboni Car Rentals"
-          class="h-12 md:h-14 w-auto object-contain rounded-lg"
+          class="h-12 md:h-14 w-auto md:w-20 object-contain rounded-lg "
         />
         <span class="hidden sm:inline-block plate-tag plate-tag--dark scale-90 origin-left">
           Car Rentals

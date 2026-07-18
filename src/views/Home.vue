@@ -8,7 +8,7 @@ import {
 import { useCars } from '../composables/useCars'
 import CarCard from '../components/CarCard.vue'
 import PlateTag from '../components/PlateTag.vue'
-import heroPoster from '../assets/hero-banner.jpeg'
+import logo from '../assets/logo.jpeg'
 
 const { cars, categories } = useCars()
 const featured = computed(() => cars.value.slice(0, 3))
@@ -41,27 +41,26 @@ const stats = [
 </script>
 
 <template>
-  <!-- HERO: full-bleed image, text overlaid -->
-  <section class="relative h-[85vh] min-h-[520px] max-h-[820px] overflow-hidden bg-ink">
+ 
+  <section class="relative h-[600px] md:h-[680px] overflow-hidden bg-ink">
     <img
-      :src="heroPoster"
+      :src="logo"
       alt="Imboni Car Rentals"
-      class="absolute inset-0 w-full h-full object-cover object-top"
+      class="absolute inset-0 w-full h-full object-cover object-bottom"
     />
-    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-transparent" />
+    <div class="absolute inset-0 bg-ink/55" />
 
-    <div class="relative h-full container-page flex flex-col justify-end pb-14 md:pb-20">
+    <div class="relative h-full container-page flex flex-col justify-center">
       <PlateTag class="mb-5 w-fit">Remera Giporoso &middot; Near Bus Station</PlateTag>
-      <h1 class="font-display font-800 text-4xl sm:text-5xl md:text-6xl text-cream leading-[1.05] max-w-2xl">
-        The car of your choice,
-        <span class="text-ember">at the right price.</span>
+      <h1 class="font-display font-800 text-3xl sm:text-4xl md:text-5xl text-cream leading-[1.15] max-w-xl">
+        The car of your choice, at the right price.
       </h1>
-      <p class="mt-5 text-cream/80 text-base md:text-lg max-w-md">
+      <p class="mt-5 text-cream/85 text-base md:text-lg max-w-md">
         Rent for a day, a week, or buy outright. Pay conveniently by MTN MoMo or Airtel Money.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row gap-4">
-        <RouterLink to="/cars?type=rent" class="btn-primary">Rent a Car</RouterLink>
-        <RouterLink to="/cars?type=sale" class="btn-secondary !text-cream !border-cream hover:!bg-cream hover:!text-ink">
+        <RouterLink to="/cars?type=rent" class="btn-primary w-fit">Rent a Car</RouterLink>
+        <RouterLink to="/cars?type=sale" class="btn-secondary w-fit !text-cream !border-cream hover:!bg-cream hover:!text-ink">
           Buy a Car
         </RouterLink>
       </div>

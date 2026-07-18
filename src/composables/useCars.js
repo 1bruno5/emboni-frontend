@@ -20,7 +20,26 @@ import car17 from '../assets/cars/car-17.jpg'
 import car18 from '../assets/cars/car-18.jpg'
 import car19 from '../assets/cars/car-19.jpg'
 import car20 from '../assets/cars/car-20.jpg'
-
+import car21 from '../assets/cars/car-21.jpg'
+import car22 from '../assets/cars/car-22.jpg'
+import car23 from '../assets/cars/car-23.jpg'
+import car24 from '../assets/cars/car-24.jpg'
+import car25 from '../assets/cars/car-25.jpg'
+import car26 from '../assets/cars/car-26.jpg'
+import car27 from '../assets/cars/car-27.jpg'
+import car28 from '../assets/cars/car-28.jpg'
+import car29 from '../assets/cars/car-29.jpg'
+import car30 from '../assets/cars/car-30.jpg'
+import car31 from '../assets/cars/car-31.jpg'
+import car32 from '../assets/cars/car-32.jpg'
+import car33 from '../assets/cars/car-33.jpg'
+import car34 from '../assets/cars/car-34.jpg'
+import car35 from '../assets/cars/car-35.jpg'
+import car36 from '../assets/cars/car-36.jpeg'
+import car37 from '../assets/cars/car-37.jpg'
+import car38 from '../assets/cars/car-38.jpg'
+import car39 from '../assets/cars/car-39.jpg'
+import car40 from '../assets/cars/car-40.jpg'
 // PLACEHOLDER DETAILS -- these images are real, but the names/years/prices/mileage
 // below are just plausible placeholders so the site works immediately. Go through
 // and replace each with the actual details for that specific car.
@@ -45,6 +64,26 @@ const cars = ref([
   { id: 'car-18', name: 'Subaru Forester', category: 'SUV', year: 2016, color: 'Blue', mileageKm: 66000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'sale', rentPricePerDay: null, salePrice: 12800000, status: 'available', image: car18, gallery: [car18], description: 'All-wheel drive SUV, great for Rwanda\'s hilly terrain.' },
   { id: 'car-19', name: 'Toyota Passo', category: 'Hatchback', year: 2018, color: 'White', mileageKm: 32000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'rent', rentPricePerDay: 24000, salePrice: null, status: 'available', image: car19, gallery: [car19], description: 'Small, nimble, and easy on fuel -- ideal for city errands.' },
   { id: 'car-20', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car20, gallery: [car20], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-21', name: 'bmw', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car21, gallery: [car21], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-22', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car22, gallery: [car22], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-23', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car23, gallery: [car23], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-24', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car24, gallery: [car24], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-25', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car25, gallery: [car25], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-26', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car26, gallery: [car26], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-27', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car27, gallery: [car27], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-28', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car28, gallery: [car28], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-29', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car29, gallery: [car29], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-30', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car30, gallery: [car30], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-31', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car31, gallery: [car31], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-32', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car32, gallery: [car32], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-33', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car33, gallery: [car33], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-34', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car34, gallery: [car34], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-35', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car35, gallery: [car35], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-36', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car36, gallery: [car36], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-37', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car37, gallery: [car37], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-38', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car38, gallery: [car38], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-39', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car39, gallery: [car39], description: 'Executive sedan with a refined ride, ideal for business travel.' },
+  { id: 'car-40', name: 'Mercedes-Benz C-Class', category: 'Sedan', year: 2017, color: 'Black', mileageKm: 47000, transmission: 'Automatic', fuel: 'Petrol', seats: 5, listingType: 'both', rentPricePerDay: 70000, salePrice: 28000000, status: 'available', image: car40, gallery: [car40], description: 'Executive sedan with a refined ride, ideal for business travel.' },
 ])
 
 const categories = computed(() => ['All', ...new Set(cars.value.map((c) => c.category))])
